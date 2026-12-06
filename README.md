@@ -49,7 +49,7 @@ You can also open the folder in Visual Studio Code and use the Live Server exten
 
 ## Contact
 
-- Email: anamikashekhawat@gmail.com
+- Email: anamikashekhawat31@gmail.com
 - GitHub: https://github.com/anamikaaa31
 
 ## Customization notes
